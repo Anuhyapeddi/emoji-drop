@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emoji Drop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hud">
+      <h1>Emoji Drop</h1>
+      <div class="stats">
+        <p>Score: <span id="score">0</span></p>
+        <p>Lives: <span id="lives">3</span></p>
+        <p>Level: <span id="level">1</span></p>
+        <p>Best: <span id="highScore">0</span></p>
+      </div>
+      <p class="hint">Move: Arrow keys / A D / drag. Catch good emojis, avoid bad ones.</p>
+    </header>
+
+    <section id="gameArea" class="game-area" aria-label="Emoji Drop game area">
+      <div id="basket" class="basket" aria-hidden="true">🧺</div>
+      <div id="overlay" class="overlay hidden">
+        <h2 id="overlayTitle">Game Over</h2>
+        <p id="overlayText">Final score: 0</p>
+        <p id="overlayBest" class="overlay-best"></p>
+        <button id="restartBtn" type="button">Play Again</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
